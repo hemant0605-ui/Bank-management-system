@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    /* Base Options */
+    "target": "ESNext",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ESNext"],
+    "types": ["node"],
+    
+    /* Path Mappings */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Strictness */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Interoperability */
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "isolatedModules": true,
+    
+    /* Module Logic */
+    "moduleDetection": "force",
+    "verbatimModuleSyntax": false, // Set to false to allow standard imports/exports
+    
+    /* Other Settings */
+    "sourceMap": true,
+    "declaration": true,
+    "jsx": "react-jsx" // Keep this if you use JSX in backend, though rare
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}
